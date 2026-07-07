@@ -1,0 +1,42 @@
+# Build output
+Debug/
+Release/
+HardwareDebug/
+
+*.elf
+*.map
+*.hex
+*.bin
+*.mot
+*.srec
+*.o
+*.obj
+*.d
+*.lst
+*.list
+
+# Logs / debug temp files
+*.log
+JLinkLog.log
+*.jlink
+
+# Eclipse / e2 studio local workspace files
+.metadata/
+.recommenders/
+RemoteSystemsTempFiles/
+
+# Private config / secrets
+user_config.h
+wifi_config.h
+cloud_config.h
+secrets.h
+HUAWEI_ESP8266_config.h
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local launch / generated config
+*.launch
+ra_cfg.txt
